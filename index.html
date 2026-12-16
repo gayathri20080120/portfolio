@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayathri | Computer Science Engineering Student &amp; Aspiring Full Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Gayathri, a B.E. Computer Science Engineering student and Aspiring Full Stack Developer skilled in HTML, CSS, JavaScript, C++, C, MongoDB, and Node.js." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Canvas -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="glow-orb orb-purple"></div>
+    <div class="glow-orb orb-cyan"></div>
+    <div class="glow-orb orb-navy"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Gayathri Home">
+        <span class="code-bracket">&lt;</span><span class="brand-name">Gayathri</span><span class="code-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#internship" class="nav-link">Internship</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-outline-glow desktop-only">Let's Talk</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot"></span>
+            <span class="mono-text">available_for_opportunities = true</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Hi, I'm <span class="gradient-text">Gayathri</span>
+          </h1>
+
+          <h2 class="hero-subtitle reveal">
+            Computer Science Engineering Student
+          </h2>
+
+          <div class="animated-role-wrap reveal" aria-live="polite">
+            <span class="role-prefix mono-text">&gt;_</span>
+            <span class="animated-role-text" id="animatedRole">Aspiring Full Stack Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description reveal">
+            Passionate about building creative websites and exploring modern technologies.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/Gayathri_Resume.pdf" download="Gayathri_Resume.pdf" class="btn btn-secondary" id="downloadResumeBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-tech-strip reveal">
+            <span class="mono-label">Core Stack:</span>
+            <div class="mini-badges">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>C / C++</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coding-themed Illustration (No human photo) -->
+        <div class="hero-visual reveal">
+          <div class="illustration-frame">
+            <div class="frame-glow"></div>
+
+            <!-- Floating Code Badges -->
+            <div class="floating-chip chip-top-left">
+              <span class="chip-dot cyan"></span>
+              <span class="mono-text">{ stack: "MERN" }</span>
+            </div>
+            <div class="floating-chip chip-bottom-right">
+              <span class="chip-dot purple"></span>
+              <span class="mono-text">status: 200 OK</span>
+            </div>
+
+            <!-- Custom Coding-Themed SVG & Interactive Terminal Illustration -->
+            <div class="dev-illustration-card">
+              <div class="window-header">
+                <div class="window-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <span class="window-title mono-text">gayathri.config.js</span>
+                <span class="window-badge mono-text">UTF-8</span>
+              </div>
+
+              <div class="illustration-svg-wrap">
+                <svg class="coding-svg" viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract developer workspace and code architecture illustration">
+                  <defs>
+                    <linearGradient id="gradCyanPurple" x1="0" y1="0" x2="520" y2="380" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#22d3ee" />
+                      <stop offset="50%" stop-color="#8b5cf6" />
+                      <stop offset="100%" stop-color="#a855f7" />
+                    </linearGradient>
+                    <linearGradient id="panelFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.95" />
+                      <stop offset="100%" stop-color="#050814" stop-opacity="0.98" />
+                    </linearGradient>
+                    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+                      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.85" />
+                      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+                    </linearGradient>
+                    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+                      <feGaussianBlur stdDeviation="8" result="blur" />
+                      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                    </filter>
+                  </defs>
+
+                  <!-- Subtle Grid Background inside Illustration -->
+                  <g opacity="0.18" stroke="#38bdf8" stroke-width="0.6">
+                    <line x1="40" y1="30" x2="480" y2="30" />
+                    <line x1="40" y1="90" x2="480" y2="90" />
+                    <line x1="40" y1="150" x2="480" y2="150" />
+                    <line x1="40" y1="210" x2="480" y2="210" />
+                    <line x1="40" y1="270" x2="480" y2="270" />
+                    <line x1="40" y1="330" x2="480" y2="330" />
+                    <line x1="90" y1="20" x2="90" y2="355" />
+                    <line x1="180" y1="20" x2="180" y2="355" />
+                    <line x1="270" y1="20" x2="270" y2="355" />
+                    <line x1="360" y1="20" x2="360" y2="355" />
+                    <line x1="450" y1="20" x2="450" y2="355" />
+                  </g>
+
+                  <!-- Orbiting Architecture Rings -->
+                  <ellipse cx="260" cy="190" rx="195" ry="120" stroke="url(#gradCyanPurple)" stroke-opacity="0.22" stroke-dasharray="6 6" stroke-width="1.2" />
+                  <circle cx="445" cy="155" r="5" fill="#22d3ee" filter="url(#softGlow)" class="svg-pulse" />
+                  <circle cx="72" cy="222" r="4.5" fill="#a855f7" filter="url(#softGlow)" class="svg-pulse" />
+
+                  <!-- Main Code Editor Card -->
+                  <rect x="44" y="42" width="320" height="224" rx="14" fill="url(#panelFill)" stroke="url(#gradCyanPurple)" stroke-opacity="0.5" stroke-width="1.5" />
+                  <!-- Sidebar in Editor -->
+                  <rect x="44" y="42" width="64" height="224" rx="14" fill="#090f24" fill-opacity="0.9" />
+                  <line x1="108" y1="42" x2="108" y2="266" stroke="#1e293b" stroke-width="1" />
+                  <!-- Sidebar File Tree Lines -->
+                  <rect x="58" y="64" width="34" height="6" rx="3" fill="#22d3ee" fill-opacity="0.65" />
+                  <rect x="64" y="82" width="28" height="5" rx="2.5" fill="#64748b" fill-opacity="0.6" />
+                  <rect x="64" y="96" width="32" height="5" rx="2.5" fill="#8b5cf6" fill-opacity="0.8" />
+                  <rect x="64" y="110" width="24" height="5" rx="2.5" fill="#64748b" fill-opacity="0.6" />
+                  <rect x="58" y="130" width="36" height="6" rx="3" fill="#a855f7" fill-opacity="0.55" />
+                  <rect x="64" y="148" width="26" height="5" rx="2.5" fill="#64748b" fill-opacity="0.5" />
+
+                  <!-- Code Lines inside Editor -->
+                  <text x="124" y="72" fill="#8b5cf6" font-family="JetBrains Mono, monospace" font-size="11.5">const</text>
+                  <text x="164" y="72" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="11.5">developer</text>
+                  <text x="234" y="72" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="11.5">= {</text>
+
+                  <text x="138" y="96" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">name:</text>
+                  <text x="180" y="96" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="11">"Gayathri"</text>
+                  <text x="250" y="96" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="11">,</text>
+
+                  <text x="138" y="118" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">degree:</text>
+                  <text x="192" y="118" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="11">"B.E. CSE"</text>
+                  <text x="262" y="118" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="11">,</text>
+
+                  <text x="138" y="140" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">focus:</text>
+                  <text x="186" y="140" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="11">"Full Stack"</text>
+                  <text x="270" y="140" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="11">,</text>
+
+                  <text x="138" y="162" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">passion:</text>
+                  <text x="200" y="162" fill="#c084fc" font-family="JetBrains Mono, monospace" font-size="11">true</text>
+
+                  <text x="124" y="184" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="11.5">};</text>
+
+                  <!-- Animated Syntax Bar -->
+                  <rect x="124" y="204" width="180" height="8" rx="4" fill="#1e293b" />
+                  <rect x="124" y="204" width="128" height="8" rx="4" fill="url(#gradCyanPurple)" class="svg-bar-anim" />
+                  <rect x="124" y="222" width="142" height="6" rx="3" fill="#1e293b" />
+                  <rect x="124" y="222" width="96" height="6" rx="3" fill="#22d3ee" fill-opacity="0.7" />
+                  <rect x="124" y="238" width="210" height="1.5" fill="url(#beamGrad)" />
+
+                  <!-- Floating Browser / API Preview Panel -->
+                  <rect x="278" y="142" width="206" height="162" rx="14" fill="#070d1f" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.4" />
+                  <rect x="278" y="142" width="206" height="28" rx="14" fill="#0f172a" />
+                  <circle cx="296" cy="156" r="3.5" fill="#22d3ee" />
+                  <circle cx="308" cy="156" r="3.5" fill="#8b5cf6" />
+                  <rect x="324" y="152" width="104" height="8" rx="4" fill="#1e293b" />
+
+                  <!-- UI Wireframe inside Floating Panel -->
+                  <rect x="294" y="182" width="84" height="44" rx="8" fill="#111b36" stroke="#8b5cf6" stroke-opacity="0.45" />
+                  <rect x="302" y="192" width="46" height="6" rx="3" fill="#c084fc" />
+                  <rect x="302" y="204" width="66" height="5" rx="2.5" fill="#475569" />
+                  <rect x="302" y="214" width="52" height="5" rx="2.5" fill="#334155" />
+
+                  <rect x="388" y="182" width="80" height="44" rx="8" fill="#111b36" stroke="#22d3ee" stroke-opacity="0.45" />
+                  <!-- Mini Code Brackets Icon -->
+                  <path d="M418 196 L409 204 L418 212" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M438 196 L447 204 L438 212" stroke="#a855f7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="431" y1="194" x2="425" y2="214" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" />
+
+                  <!-- Database & Server Nodes -->
+                  <rect x="294" y="238" width="174" height="50" rx="10" fill="#0b132b" stroke="#334155" />
+                  <circle cx="316" cy="263" r="10" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-width="1.4" />
+                  <circle cx="316" cy="263" r="3.5" fill="#22d3ee" />
+                  <path d="M332 263 H366" stroke="url(#gradCyanPurple)" stroke-width="2" stroke-dasharray="4 3" />
+                  <rect x="370" y="251" width="84" height="24" rx="6" fill="#151f3d" stroke="#8b5cf6" stroke-opacity="0.5" />
+                  <text x="381" y="267" fill="#e2e8f0" font-family="JetBrains Mono, monospace" font-size="10">API: READY</text>
+
+                  <!-- Bottom Terminal Strip -->
+                  <rect x="74" y="294" width="234" height="54" rx="12" fill="#050918" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="1.3" />
+                  <text x="90" y="317" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="10.5">$ npm run dev</text>
+                  <text x="90" y="335" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="10.5">&gt; Server active on :3000</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono-text">01. // ABOUT ME</span>
+          <h2 class="section-title">Crafting Clean Code &amp; <span class="gradient-text">Digital Experiences</span></h2>
+          <p class="section-subtitle">Blending Computer Science fundamentals with modern full stack web engineering.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card spotlight-card about-main reveal">
+            <div class="card-badge mono-text">
+              <span class="badge-icon">&lt;/&gt;</span> B.E. Computer Science &amp; Engineering
+            </div>
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Gayathri</strong>, a dedicated <strong>B.E. Computer Science Engineering student</strong> with a strong curiosity for how modern software and scalable web applications work under the hood.
+            </p>
+            <p>
+              My core interest lies in <strong>web development and programming</strong>—from designing clean, responsive user interfaces with HTML, CSS, and JavaScript to building reliable backend architectures with Node.js, MongoDB, and problem-solving in C and C++.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Web Development</h4>
+                  <p>Responsive UI, smooth interactions &amp; modern full stack apps.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Core Programming</h4>
+                  <p>Structured logic, algorithms &amp; OOP with C and C++.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side">
+            <div class="glass-card spotlight-card terminal-profile reveal">
+              <div class="window-header compact">
+                <div class="window-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <span class="window-title mono-text">profile.json</span>
+              </div>
+              <pre class="terminal-code"><code><span class="t-brace">{</span>
+  <span class="t-key">"name"</span>: <span class="t-str">"Gayathri"</span>,
+  <span class="t-key">"degree"</span>: <span class="t-str">"B.E. Computer Science Engineering"</span>,
+  <span class="t-key">"role"</span>: <span class="t-str">"Aspiring Full Stack Developer"</span>,
+  <span class="t-key">"interests"</span>: [
+    <span class="t-str">"Web Development"</span>,
+    <span class="t-str">"Backend APIs"</span>,
+    <span class="t-str">"Problem Solving"</span>
+  ],
+  <span class="t-key">"internship"</span>: <span class="t-str">"MERN Stack Developer"</span>,
+  <span class="t-key">"learning"</span>: <span class="t-bool">true</span>
+<span class="t-brace">}</span></code></pre>
+            </div>
+
+            <div class="stats-row reveal">
+              <div class="glass-card stat-card">
+                <span class="stat-value gradient-text">7+</span>
+                <span class="stat-label">Core Technologies</span>
+              </div>
+              <div class="glass-card stat-card">
+                <span class="stat-value gradient-text">MERN</span>
+                <span class="stat-label">Internship Stack</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono-text">02. // TECH STACK</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Tools and languages I use to design, code, and ship full stack solutions.</p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button class="filter-btn" data-skill-filter="backend" role="tab" aria-selected="false">Backend &amp; Database</button>
+          <button class="filter-btn" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- HTML -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"></path>
+                  <path d="M8 8h8l-.5 4H9l.3 3L12 16l2.7-1 .3-2"></path>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Frontend</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic markup, accessible document structure, and SEO-friendly web layouts.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 95%;"></div>
+            </div>
+          </article>
+
+          <!-- CSS -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M4 3l1.5 16.5L12 21l6.5-1.5L20 3H4z"></path>
+                  <path d="M8 8h8l-1 4H9.5l.5 3.5L12 16l2-.5"></path>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Styling</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Modern Grid, Flexbox, responsive design systems, glassmorphism, and animations.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 90%;"></div>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="frontend">
+            <div class="skill-top">
+              <div class="skill-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M10 10v5a2 2 0 0 1-2 2H7"></path>
+                  <path d="M17 10.5c-.5-.5-1.5-.7-2.2-.3-.8.4-.9 1.5-.1 2l1.6.9c.9.5.8 1.8-.2 2.2-.9.4-2 .1-2.5-.5"></path>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Frontend / Logic</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>ES6+, asynchronous APIs, DOM manipulation, and dynamic interactive experiences.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 88%;"></div>
+            </div>
+          </article>
+
+          <!-- Node.js -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="backend">
+            <div class="skill-top">
+              <div class="skill-icon icon-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 2l8.5 5v10L12 22l-8.5-5V7L12 2z"></path>
+                  <path d="M9.5 14.5V9.5L14.5 14.5V9.5"></path>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Backend</span>
+            </div>
+            <h3>Node.js</h3>
+            <p>Event-driven backend services, Express REST APIs, middleware, and server logic.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 84%;"></div>
+            </div>
+          </article>
+
+          <!-- MongoDB -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="backend">
+            <div class="skill-top">
+              <div class="skill-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <ellipse cx="12" cy="6" rx="7" ry="3"></ellipse>
+                  <path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6"></path>
+                  <path d="M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"></path>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Database</span>
+            </div>
+            <h3>MongoDB</h3>
+            <p>NoSQL document modeling, CRUD operations, aggregation pipelines, and Mongoose.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 82%;"></div>
+            </div>
+          </article>
+
+          <!-- C++ -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="programming">
+            <div class="skill-top">
+              <div class="skill-icon icon-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M12 2l8.5 5v10L12 22l-8.5-5V7L12 2z"></path>
+                  <path d="M10.5 9.5a3 3 0 1 0 0 5"></path>
+                  <path d="M14 12h3m-1.5-1.5v3"></path>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Programming</span>
+            </div>
+            <h3>C++</h3>
+            <p>Object-oriented programming, STL containers, data structures, and algorithms.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 86%;"></div>
+            </div>
+          </article>
+
+          <!-- C -->
+          <article class="glass-card spotlight-card skill-card reveal" data-skill-cat="programming">
+            <div class="skill-top">
+              <div class="skill-icon icon-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <span class="skill-tag mono-text">Systems / Core</span>
+            </div>
+            <h3>C</h3>
+            <p>Strong foundational programming, pointers, memory management, and core logic.</p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 85%;"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono-text">03. // FEATURED WORK</span>
+          <h2 class="section-title">Academic &amp; Personal <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Selected builds combining clean interfaces, full stack APIs, and computer science fundamentals.</p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="filter-btn" data-project-filter="academic" role="tab" aria-selected="false">Academic</button>
+          <button class="filter-btn" data-project-filter="personal" role="tab" aria-selected="false">Personal</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Personal Portfolio Website -->
+          <article class="glass-card spotlight-card project-card reveal" data-project-cat="personal" data-project-id="personal-portfolio">
+            <div class="project-preview preview-1">
+              <div class="preview-code mono-text">&lt;Gayathri /&gt; Portfolio</div>
+              <span class="project-kind">Personal Project</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>A modern and responsive personal portfolio website designed to showcase my educational background, technical skills, internship experience, and projects.</p>
+              <div class="tech-pills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link details-trigger" type="button" data-project="personal-portfolio">
+                  View Details
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="projects-empty mono-text" id="projectsEmpty" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- 5. Internship Section -->
+    <section id="internship" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono-text">04. // EXPERIENCE</span>
+          <h2 class="section-title">Internship <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">Hands-on industry exposure building end-to-end web applications.</p>
+        </div>
+
+        <div class="internship-timeline reveal">
+          <div class="timeline-line" aria-hidden="true"></div>
+          <article class="glass-card spotlight-card internship-card">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="internship-header">
+              <div>
+                <span class="internship-badge mono-text">MERN STACK INTERN</span>
+                <h3>Full Stack Development Internship (MERN Stack)</h3>
+                <p class="internship-meta">Web Engineering &amp; Full Stack Application Development</p>
+              </div>
+              <div class="mern-pills">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React</span>
+                <span>Node.js</span>
+              </div>
+            </div>
+
+            <div class="internship-body">
+              <p>
+                Gained practical experience developing full stack web applications using the MERN stack, bridging responsive frontend interfaces with scalable backend APIs and NoSQL databases.
+              </p>
+              <ul class="internship-list">
+                <li>Designed and integrated RESTful APIs using <strong>Node.js</strong> and <strong>Express.js</strong> for CRUD workflows and data validation.</li>
+                <li>Modeled structured document schemas and queries in <strong>MongoDB</strong> for reliable application data persistence.</li>
+                <li>Built modular, mobile-responsive UI components with <strong>React</strong>, <strong>HTML5</strong>, <strong>CSS3</strong>, and modern <strong>JavaScript</strong>.</li>
+                <li>Collaborated using Git workflows, debugging tools, and clean code practices for maintainable full stack delivery.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono-text">05. // GET IN TOUCH</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">Open to full stack internships, collaborative projects, and developer conversations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-links-col reveal">
+            <!-- Email Card -->
+            <a href="mailto:gayathri20080120@gmail.com" class="glass-card spotlight-card contact-card contact-card-link" aria-label="Email gayathri20080120@gmail.com">
+              <div class="contact-icon icon-cyan">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                  <path d="M22 7l-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label mono-text">Email</span>
+                <span class="contact-value">gayathri20080120@gmail.com</span>
+              </div>
+              <button class="copy-btn" type="button" data-copy="gayathri20080120@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+              <span class="external-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <!-- LinkedIn Card -->
+            <a href="https://www.linkedin.com/in/gayathri-loganathan-/" target="_blank" rel="noopener noreferrer" class="glass-card spotlight-card contact-card contact-card-link" aria-label="Open LinkedIn profile">
+              <div class="contact-icon icon-purple">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label mono-text">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/gayathri-loganathan-</span>
+              </div>
+              <span class="external-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <!-- GitHub Card -->
+            <a href="https://github.com/gayathri20080120/Fullstak-development" target="_blank" rel="noopener noreferrer" class="glass-card spotlight-card contact-card contact-card-link" aria-label="Open GitHub profile">
+              <div class="contact-icon icon-cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33c.85 0 1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                </svg>
+              </div>
+              <div class="contact-info">
+                <span class="contact-label mono-text">GitHub</span>
+                <span class="contact-value">github.com/gayathri20080120/Fullstak-development</span>
+              </div>
+              <span class="external-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <!-- Quick Message Form -->
+          <form class="glass-card spotlight-card contact-form reveal" id="contactForm" novalidate>
+            <div class="form-header">
+              <span class="mono-text form-tag">// send_message()</span>
+              <h3>Drop a Quick Message</h3>
+            </div>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="your.email@gmail.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me about an opportunity or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="code-bracket">&lt;</span><span class="brand-name">Gayathri</span><span class="code-bracket">/&gt;</span>
+        <span class="footer-note">Computer Science Engineering Student &bull; Aspiring Full Stack Developer</span>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:gayathri20080120@gmail.com" aria-label="Email Gayathri">Email</a>
+        <a href="https://www.linkedin.com/in/gayathri-loganathan-/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/gayathri20080120/Fullstak-development" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#home" class="back-to-top" aria-label="Back to top">&uarr; Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card glass-card">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <span class="modal-badge mono-text" id="modalBadge">Project</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="modal-highlights">
+        <h4 class="mono-text">Features</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="tech-pills" id="modalStack"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-sm" id="modalCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

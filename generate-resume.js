@@ -97,7 +97,7 @@ function heading(t) {
 
 // ---------- BUILD CONTENT ----------
 text(R.name, { font: 'F2', size: 22, color: '0.07 0.11 0.24', gap: 3, center: true });
-text(R.contact, { size: 9.5, color: MUTED, gap: 2, center: false });
+text(R.contact, { size: 9.5, color: MUTED, gap: 2, center: true ,text-align:center});
 
 heading('PROFESSIONAL SUMMARY');
 para(R.summary);

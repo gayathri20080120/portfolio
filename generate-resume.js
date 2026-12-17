@@ -9,7 +9,7 @@ const path = require('path');
 // ---------- RESUME CONTENT (edit here) ----------
 const R = {
   name: 'L. GAYATHRI',
-  contact: '8667749412 | gayathri20080120@gmail.com | Salem, Tamil Nadu',
+  contact: '8667749412 | gayathri20080120@gmail.com |https://github.com/gayathri20080120| Salem, Tamil Nadu',
   summary:
     'Second-year B.E. Computer Science and Engineering student interested in full-stack web development. Completed internship training in MERN Stack development at Livewire, Salem. Built a personal portfolio website and continuing to improve practical skills in frontend, backend, and database technologies.',
   skills: [

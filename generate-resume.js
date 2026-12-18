@@ -68,10 +68,10 @@ function wrap(t, size, maxW) {
   return out;
 }
 
-function text(t, { font = 'F1', size = BODY_SIZE, color = BODY, x = LEFT, gap = 3, center = false } = {}) {
+function text(t, { font = 'F1', size = BODY_SIZE, color = BODY, x = LEFT, gap = 3, center = false,shift=0 } = {}) {
   y -= size;
   let px = x;
-  if (center) px = (LEFT + RIGHT) / 2 - (t.length * size * 0.5) / 2;
+  if (center) px = (LEFT + RIGHT) / 2 - (t.length * size * 0.5) / 2-shift;
   items.push({ text: t, font, size, x: px, y, color });
   y -= gap;
 }
@@ -97,7 +97,7 @@ function heading(t) {
 
 // ---------- BUILD CONTENT ----------
 text(R.name, { font: 'F2', size: 22, color: '0.07 0.11 0.24', gap: 3, center: true });
-text(R.contact, { size: 9.5, color: MUTED, gap: 2, center: false ,text-align:center});
+text(R.contact, { size: 9.5, color: MUTED, gap: 2, center: true ,text-align:center,shift:15});
 
 heading('PROFESSIONAL SUMMARY');
 para(R.summary);

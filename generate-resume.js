@@ -48,7 +48,7 @@ const BLUE = '0.06 0.45 0.65';
 const DARK = '0.1 0.14 0.22';
 const BODY = '0.15 0.2 0.28';
 const MUTED = '0.35 0.42 0.52';
-const LEFT = 54, RIGHT = 558;
+const LEFT = 30, RIGHT = 558;
 const BODY_SIZE = 10.5;
 
 const items = [];
